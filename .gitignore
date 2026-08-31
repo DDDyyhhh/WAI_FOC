@@ -1,0 +1,14 @@
+# Build output
+build/
+
+# Editor and OS files
+.vscode/*.log
+.DS_Store
+Thumbs.db
+
+# Generated binaries and listings
+*.elf
+*.hex
+*.bin
+*.map
+*.list
